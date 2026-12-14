@@ -1,0 +1,130 @@
+/*
+ * mapping-colors.css
+ * ------------------
+ * CSS classes for visual column mapping indicators.
+ * Applied to table header cells and all data cells in a mapped column.
+ *
+ * Usage:
+ *   .mapping-color-1  →  mapping pair 1 (source column + its database column)
+ *   .mapping-color-2  →  mapping pair 2
+ *   ...
+ *   .mapping-row-key  →  the row-key column (source + database)
+ *
+ * Colors follow MUI's design language — muted backgrounds with colored borders.
+ * They are readable with dark text at all times.
+ */
+
+/* ── Mapping pair colors ──────────────────────────────────────────── */
+
+.mapping-color-1 {
+  background-color: #e3f2fd !important;   /* blue-50 */
+  border-bottom: 3px solid #1976d2 !important;
+}
+.mapping-color-1-cell {
+  background-color: #f0f8ff !important;
+}
+
+.mapping-color-2 {
+  background-color: #e8f5e9 !important;   /* green-50 */
+  border-bottom: 3px solid #388e3c !important;
+}
+.mapping-color-2-cell {
+  background-color: #f1faf1 !important;
+}
+
+.mapping-color-3 {
+  background-color: #fff8e1 !important;   /* amber-50 */
+  border-bottom: 3px solid #f9a825 !important;
+}
+.mapping-color-3-cell {
+  background-color: #fffcf0 !important;
+}
+
+.mapping-color-4 {
+  background-color: #fce4ec !important;   /* pink-50 */
+  border-bottom: 3px solid #c2185b !important;
+}
+.mapping-color-4-cell {
+  background-color: #fff5f8 !important;
+}
+
+.mapping-color-5 {
+  background-color: #ede7f6 !important;   /* deep-purple-50 */
+  border-bottom: 3px solid #6a1b9a !important;
+}
+.mapping-color-5-cell {
+  background-color: #f8f3ff !important;
+}
+
+.mapping-color-6 {
+  background-color: #e0f7fa !important;   /* cyan-50 */
+  border-bottom: 3px solid #00838f !important;
+}
+.mapping-color-6-cell {
+  background-color: #f0fdff !important;
+}
+
+.mapping-color-7 {
+  background-color: #fff3e0 !important;   /* orange-50 */
+  border-bottom: 3px solid #e65100 !important;
+}
+.mapping-color-7-cell {
+  background-color: #fffaf0 !important;
+}
+
+.mapping-color-8 {
+  background-color: #e8eaf6 !important;   /* indigo-50 */
+  border-bottom: 3px solid #283593 !important;
+}
+.mapping-color-8-cell {
+  background-color: #f4f5ff !important;
+}
+
+.mapping-color-9 {
+  background-color: #e0f2f1 !important;   /* teal-50 */
+  border-bottom: 3px solid #00695c !important;
+}
+.mapping-color-9-cell {
+  background-color: #f0faf8 !important;
+}
+
+.mapping-color-10 {
+  background-color: #f3e5f5 !important;   /* purple-50 */
+  border-bottom: 3px solid #7b1fa2 !important;
+}
+.mapping-color-10-cell {
+  background-color: #fcf4ff !important;
+}
+
+.mapping-color-11 {
+  background-color: #fbe9e7 !important;   /* deep-orange-50 */
+  border-bottom: 3px solid #bf360c !important;
+}
+.mapping-color-11-cell {
+  background-color: #fff5f3 !important;
+}
+
+.mapping-color-12 {
+  background-color: #f9fbe7 !important;   /* lime-50 */
+  border-bottom: 3px solid #827717 !important;
+}
+.mapping-color-12-cell {
+  background-color: #fdfff0 !important;
+}
+
+/* ── Row-key column indicator ─────────────────────────────────────── */
+/*
+ * Used ONLY to mark the row-key (identifier) column.
+ * Deliberately different from mapping pair colors so users can
+ * distinguish "this is the matching key" from "this is a mapped data column".
+ */
+.mapping-row-key {
+  background-color: #fff8e1 !important;
+  border-bottom: 3px solid #f57f17 !important;
+  position: relative;
+}
+
+.mapping-row-key-cell {
+  background-color: #fffdf5 !important;
+  font-weight: 600 !important;
+}
